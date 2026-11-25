@@ -1,0 +1,20 @@
+nav ul{
+    list-style-type: none;
+    display: flex;/*converts verical list to horizontal list*/
+    justify-content: space-around;/*space around the list items*/
+    /*justify-content: space-evenly;/*space evenly between the list items*/
+    /*justify-content: space-between;/*space between the list items*/
+    background-color:beige;
+    padding: 50px;
+    font-family: "M PLUS U", sans-serif;
+    border: 2px solid black;
+    align-items: center;/*aligns the list items in the center of the nav bar*/
+    font-size: 20px;
+
+}
+nav ul li:hover{
+   font-weight: bold;/*changes the font weight of the list item when hovered over*/    
+   cursor: pointer;
+   margin:0 10px;
+}
+/*hoverr is used to change the style of an element when the mouse is hovered over it*/

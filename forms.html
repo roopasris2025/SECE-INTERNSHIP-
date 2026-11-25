@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="success.html" method="post">
+        <p>
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" placeholder="Enter your name"
+            required minlength="3" maxlength="30">
+        </p>
+        <p>
+            <label for="mobile-no">Mobile No:</label>
+            <input type="number" id="mobile-no" placeholder="Enter your mobile number" minlength="10" maxlength="10">
+        </p>
+        <p>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+            <label for="other">Other</label>
+            <input type="radio" name="gender" id="other" value="other">
+        </p>
+        <p> 
+            <label for ="email">Email:</label>
+            <input type="email"id="email" placeholder="Enter your email">
+
+        </p>
+        <p>
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Enter your password">
+
+        </p>
+        <p>
+            <label for ="Department">Department:</label>
+            <select name="Department" id="Department">
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+                <option value="CIVIL">CIVIL</option>
+            </select>
+
+        </p>
+        <p>
+            <label for="Skills">Skills:</label>
+            <input type="checkbox" name="Skills" id="HTML" value="HTML">
+            <label for="HTML">HTML</label>
+            <input type="checkbox" name="Skills" id="CSS" value="CSS">
+            <label for="CSS">CSS</label>
+            <input type="checkbox" name="Skills" id="JavaScript" value="JavaScript">
+            <label for="JavaScript">JavaScript</label>
+        </p>
+        <p>
+            <label for="upload">Upload Resume:</label>
+            <input type="file" id="upload" name="upload">
+            
+        </p>
+        <p>
+            <label for="Remarks">Remarks:</label><br>
+            <textarea name="Remarks" id="Remarks"
+                 cols="30" rows="4">
+            </textarea><br><br>
+
+        </p>
+        <p>
+            <input type="checkbox" name="terms" id="terms">
+            <label for="terms">I agree to the terms and conditions</label>
+        </p>
+        <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+
+    </form>
+</body>
+</html>
+       

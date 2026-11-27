@@ -1,0 +1,27 @@
+div{
+    background-color: aqua;
+    height:100px;
+    width:100px;
+}
+span{
+    background-color: blue;
+
+}
+ nav a{
+
+    text-decoration: none;
+    color:white;
+    font-family: 'Courier New', Courier, monospace;
+ }
+ nav{
+    background-color: black;
+    padding:10px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-evenly;/*it is only useful for space b/w the content*/
+    align-items: center;/*it is used to align the items in a row*/
+ }
+ nav{
+    display: flex;
+    flex-direction: column;/*it is used to align the items in a column*/
+ }

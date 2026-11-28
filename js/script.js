@@ -134,13 +134,13 @@
 // let sortedArray=arr.sort((a,b)=>b-a)
 // console.log(sortedArray)
 
-//String concept
-let str = "JavaScript";
-let count = 0;
+// //String concept
+// let str = "JavaScript";
+// let count = 0;
 
-for (let i = 0; str[i] !== undefined; i++) {
-    count++;
-}
+// for (let i = 0; str[i] !== undefined; i++) {
+//     count++;
+// }
 
 // console.log(count);
 
@@ -161,14 +161,14 @@ for (let i = 0; str[i] !== undefined; i++) {
 // }
  
 
-//example of shallow copy
-let student=
-    {
-        name:"ROOPA",age:19
-    }
+// //example of shallow copy
+// let student=
+//     {
+//         name:"ROOPA",age:19
+//     }
 
 
-let newstd=[...student]
-newstd.name="GEETHA"
-console.log(newstd)
-console.log(student)
+// let newstd=[...student]
+// newstd.name="GEETHA"
+// console.log(newstd)
+// console.log(student)

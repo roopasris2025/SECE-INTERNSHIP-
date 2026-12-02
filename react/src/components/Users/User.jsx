@@ -1,5 +1,5 @@
-import React,{useEffect,useState} from 'react'
- const [loading, setLoading] = useState(true)
+// import React,{useEffect,useState} from 'react'
+//  const [loading, setLoading] = useState(true)
 // const User = () => {
 //  const[count,setCount]=useState(0)
 //  const incrementCount=()=>{
@@ -14,4 +14,18 @@ import React,{useEffect,useState} from 'react'
 //   )
 // }
  
-export default User
+// export default User
+import React, { useState } from 'react'
+
+const Users = () => {
+
+    const [users, setUsers] = useState([])
+
+    return (
+        <div>
+            <h1>Users</h1>
+        </div>
+    )
+}
+
+export default Users

@@ -5,6 +5,8 @@ import Count from "./components/Count/Count";
 import ToDoList from"./components/ToDoList/Todo";
 import Users from"./components/Users/User";
 import HookForm from"./components/HookForm/Form";
+import ZodForm from './components/NewForm/ZodForm'
+
 
 // function App() {
 //   return (
@@ -22,7 +24,8 @@ import HookForm from"./components/HookForm/Form";
 function App() {
   return (
     <div>
-      <HookForm />
+      {/* <HookForm /> */}
+      <ZodForm />
     </div>
   );
 }

@@ -66,23 +66,46 @@
 
 //express js
 
+// import express from 'express'
+// const app=express()
+
+// app.get('/',(req,res)=>{
+//     res.send('this is main page')
+// })
+// app.get('/about',(req,res)=>{
+//     res.send('this is about page')
+// })
+// app.get('/contact',(req,res)=>{
+//     res.send('this is contact page')
+// })      
+// app.get('/help',(req,res)=>{
+//     res.send('this is help page')
+// })
+// app.get('/services',(req,res)=>{
+//     res.send('this is services page')
+// })
+// app.listen(8080,()=>{
+//     console.log('Server is running on port 8080')
+// })
+// import express from 'express'
+// const app=express()
+// app.get('/search',(req,res)=>{
+//     const name=req.query.name
+//     res.send('the name which you have searched is ${name}')
+// })
+// app.get('/id',(req,res)=>{
+//     const id=req.query.id
+//     res.send('the id which you have searched is ${id}')
+// })
+// app.listen(8080,()=>{
+//     console.log('Server is running on port 8080')
+// })
 import express from 'express'
 const app=express()
-
-app.get('/',(req,res)=>{
-    res.send('this is main page')
-})
-app.get('/about',(req,res)=>{
-    res.send('this is about page')
-})
-app.get('/contact',(req,res)=>{
-    res.send('this is contact page')
-})      
-app.get('/help',(req,res)=>{
-    res.send('this is help page')
-})
-app.get('/services',(req,res)=>{
-    res.send('this is services page')
+app.use(express.json())
+app.post('/student',(req,res)=>{
+    const name=req.body.name
+    res.send(`the name which you have entered is ${name}`)
 })
 app.listen(8080,()=>{
     console.log('Server is running on port 8080')

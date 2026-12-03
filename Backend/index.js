@@ -100,13 +100,70 @@
 // app.listen(8080,()=>{
 //     console.log('Server is running on port 8080')
 // })
+// import express from 'express'
+// const app=express()
+// app.use(express.json())
+// app.post('/student',(req,res)=>{
+//     const name=req.body.name
+//     res.send(`the name which you have entered is ${name}`)
+// })
+// app.listen(8080,()=>{
+//     console.log('Server is running on port 8080')
+// })
 import express from 'express'
 const app=express()
+const person=[
+{
+    id:1,
+    name:'roopasri',
+    age:20
+},
+{
+    id:2,
+    name:'sri',
+    age:21
+    
+}
+]
+app.get('/persons',(req,res)=>{
+    res.json(person)
+})
 app.use(express.json())
-app.post('/student',(req,res)=>{
-    const name=req.body.name
-    res.send(`the name which you have entered is ${name}`)
+app.post('/CreateStudent',(req,res)=>{
+    const newPerson={
+        id: person.length+1,
+        name :req.body.name,
+        age :req.body.age
+    }
+    person.push(newPerson)
+    res.json(newPerson)
+})
+//find a name from the id 
+app.get('/persons/:id',(req,res)=>{
+    const id=Number(req.params.id)
+    const foundPerson=person.findIndex((p)=>p.id===id)
+    if(foundPerson){
+        res.json(person[foundPerson])
+    }
+    else{
+        res.status(404).json({message:'Person not found'})
+    }
+})
+//deleting a person from the list
+app.delete('/deleteuser/:id',(req,res)=>{
+    const id=Number(req.params.id)
+    const foundPerson=person.findIndex((p)=>p.id===id)
+    person.splice(foundPerson,1)
+    res.json({message:'Person deleted successfully'})
+})
+app.put('/updateuser/:id',(req,res)=>{
+    const id=Number(req.params.id)
+    const foundPerson=person.findIndex((p)=>p.id===id)
+    person[foundPerson].name=req.body.name
+    // person.age=req.body.age
+    res.json({message:'Person updated successfully'})
 })
 app.listen(8080,()=>{
     console.log('Server is running on port 8080')
 })
+

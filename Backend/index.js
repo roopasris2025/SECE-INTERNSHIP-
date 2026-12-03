@@ -1,7 +1,8 @@
 // import os from 'os'
 // console.log(os.platform())
-import fs from 'fs'
+// import fs from 'fs'
 // fs.writeFileSync('demo.txt','HelloWorld')
+
 //exisit a file or not.
 // if(fs.existsSync('demo.txt')) {
 //     console.log('File exisit')
@@ -25,30 +26,64 @@ import fs from 'fs'
 
 
 // read file in asynchronous way
-fs.readFile('today.txt','utf-8',(err,data)=>{
-    if(err){
-        console.log(err)
-    }
-    else{
-        console.log(data)
-        console.log('File is read successfully')
-    }
-})
+// fs.readFile('today.txt','utf-8',(err,data)=>{
+    // if(err){
+    //     console.log(err)
+    // }
+    // else{
+    //     console.log(data)
+    //     console.log('File is read successfully')
+    // }
+// })
 //delete file
-fs.unlink('today.txt',(err)=>{
-    if(err){
-        console.log(err)
-    }
-    else{
-        console.log('File is deleted successfully')
-    }
-})
-fs.unlink('n.txt',(err)=>{
-    if(err){
-        console.log(err)
-    }
-    else{
-        console.log('File is deleted successfully')
-    }
-})
+// fs.unlink('today.txt',(err)=>{
+//     if(err){
+//         console.log(err)
+//     }
+//     else{
+//         console.log('File is deleted successfully')
+//     }
+// })
+// fs.unlink('n.txt',(err)=>{
+//     if(err){
+//         console.log(err)
+//     }
+//     else{
+//         console.log('File is deleted successfully')
+//     }
+// })
 
+
+//node server js
+// import http from 'http'
+// const server=http.createServer((req,res)=>{
+//     res.end('Hello world, this is my first server')
+// })
+// server.listen(8080,()=>{
+//     console.log('Server is running on port 8080')
+// }) 
+
+
+//express js
+
+import express from 'express'
+const app=express()
+
+app.get('/',(req,res)=>{
+    res.send('this is main page')
+})
+app.get('/about',(req,res)=>{
+    res.send('this is about page')
+})
+app.get('/contact',(req,res)=>{
+    res.send('this is contact page')
+})      
+app.get('/help',(req,res)=>{
+    res.send('this is help page')
+})
+app.get('/services',(req,res)=>{
+    res.send('this is services page')
+})
+app.listen(8080,()=>{
+    console.log('Server is running on port 8080')
+})
